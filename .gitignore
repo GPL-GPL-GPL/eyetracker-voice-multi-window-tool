@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.pyc
+build/
+dist/
+datasets/
+models/
+*.joblib
+*.jsonl.tmp
